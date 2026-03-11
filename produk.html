@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Bootstrap CSS ONLINE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- lightbox-->
+     <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+     <style>
+        html{scroll-behavior:smooth;}
+        body{padding-top:70px;}
+        .navbar{background:#6f4e37 !important;}
+        .banner{height:100vh;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('cafe.jpg');background-size:cover;background-position:center;}
+        .main-color{background:#6f4e37;}
+        .icon-services{width:70px;height:70px;background:#ffc107;border-radius:50%;font-size:28px;color:#000;}
+        .hovered:hover{transform:translateY(-6px);transition:.3s;box-shadow:0 8px 20px rgba(0,0,0,.2);}        
+    </style>
+</head>
+<body>
+
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark main-color">
+    <div class="container-fluid">
+       <a class="navbar-brand me-auto" href="#"> Vizia's Cafe</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Rewards</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Profil</a>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Banner -->
+<div class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center">
+        <h1 class="text-light">Welcome in MyResto</h1>
+        <p class="text-light mb-4"> Enjoy our delicious food </p>
+</div>
+</div>
+
+<!--Produk-->
+    <section id="produk">
+  <div class="container-fluid py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-md-8 mb-4">
+        <h4 class="text-light text-center mb-4">Category</h4>
+        <ul class="list-group">
+          <li class="list-group-item active">Food Category</li>
+          <li class="list-group-item">Western Food</li>
+          <li class="list-group-item">Estern Food</li> 
+          <li class="list-group-item">Tradisional Food</li>       
+          <li class="list-group-item">Drink</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-9">
+        <h4 class="text-center text-light mb-4">All Products</h4>
+
+        <div class="row">
+
+          <!-- 1 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a 
+              href="" 
+              data-lightbox="produk"
+              data-title="Croisant"
+              >
+                <img 
+                src="Croisant Sale.jpg" 
+                class="card-img-top product-img" 
+                alt="Croisant"
+                >
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Croisant</h5>
+                <p>A delicious layered cake filled with custard</p>
+                <h5 class="text-warning mb-3">Rp 23.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select an action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Product details</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="Crombolony" 
+              data-lightbox="produk"
+              data-title="Crombolony "
+              >
+                <img src="Cromboloni.jpg" 
+                class="card-img-top product-img" 
+                alt="Crombolony">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning"> Crombolony </h5>
+                <p>A delicious layered cake filled with custard</p>
+                <h5 class="text-warning mb-3">Rp 22.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select an action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Product details</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan3.webp" 
+              data-lightbox="produk"
+              data-title="Raspberry Danish">
+                <img src="Raspberry Danishh.jpg" 
+                class="card-img-top product-img" 
+                alt="Raspberry Danish">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Raspberry Danish</h5>
+                <p>A cake with a crunchy and a buttery filling.</p>
+                <h5 class="text-warning mb-3">Rp 23.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select an action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Product details</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan4.webp" 
+              data-lightbox="produk"
+              data-title="Lychee Tea">
+                <img src="Lychee teaaa.jpg" 
+                class="card-img-top product-img" 
+                alt="Lychee Tea">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Lychee Tea</h5>
+                <p>Refreshing tea with a sweet and sour blend of lychee.</p>
+                <h5 class="text-warning mb-3">Rp 12.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Produk details</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan5.png" 
+              data-lightbox="produk"
+              data-title="Matcha">
+                <img src="Matchaa.jpg" 
+                class="card-img-top product-img" 
+                alt="Matcha">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Matcha</h5>
+                <p>A sweet and bitter creamy drink from Japan.</p>
+                <h5 class="text-warning mb-3">Rp. 20.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select Action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Product trolley</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan6.png" 
+              data-lightbox="produk"
+              data-title="Steak Mashed Potato">
+                <img src="Steak Mashed Potatoo.jpg" 
+                class="card-img-top product-img" 
+                alt="Steak Mashed Potato">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Steak Mashed Potato</h5>
+                <p>Savory steak with soft mashed potatoes.</p>
+                <h5 class="text-warning mb-3">Rp 86.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select Action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Product details</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan7.png" 
+              data-lightbox="produk"
+              data-title="Burger">
+                <img src="Burger.jpg" 
+                class="card-img-top product-img" 
+                alt="Burger">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Burger</h5>
+                <p>A pile of bread, meat, eggs, lettuce, tomatoes, cheese, sauce, which has a salty, spicy and savory taste.</p>
+                <h5 class="text-warning mb-3">Rp. 34.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select Action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#"> Add to trolley </a></li>
+                    <li><a class="dropdown-item" href="#"> Product detail </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan8.png" 
+              data-lightbox="produk"
+              data-title="Cola">
+                <img src="Cola.avif" 
+                class="card-img-top product-img" 
+                alt="Cola">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">Cola</h5>
+                <p>A soda drink that provides a sweet, sour, sparkling and refreshing taste perfect for drinking on a very hot day.</p>
+                <h5 class="text-warning mb-3">Rp 8.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select Action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#"> Product details</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9 -->
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <a href="makanan9.jpg" 
+              data-lightbox="produk"
+              data-title="French Friesh">
+                <img src="French Friesh.jpg" 
+                class="card-img-top product-img" 
+                alt="French Friesh">
+              </a>
+              <div class="card-body text-center">
+                <h5 class="text-warning">French Friesh</h5>
+                <p>Crispy French fries that have a salty, savory taste combined with spicy sauce.</p>
+                <h5 class="text-warning mb-3">Rp. 15.000</h5>
+                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Select Action
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Add to trolley</a></li>
+                    <li><a class="dropdown-item" href="#">Product detail</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+          <nav aria-label="Page navigation example">
+  <ul class="pagination justify-content-center mt-4 text-center">
+    
+    <li class="page-item">
+      <a class="page-link" href="#">Previous</a>
+    </li>
+
+    <li class="page-item">
+      <a class="page-link" href="#">1</a>
+    </li>
+
+    <li class="page-item">
+      <a class="page-link" href="#">2</a>
+    </li>
+
+    <li class="page-item">
+      <a class="page-link" href="#">3</a>
+    </li>
+
+    <li class="page-item">
+      <a class="page-link" href="#">Next</a>
+    </li>
+  </ul>
+</nav>
+ </div>
+     </div>
+       </div>
+         </div>
+</section>
+
+<!-- Section Footer -->
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-6"> Meet Us</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+        <!-- Subscribe -->
+        <h5 class="text-center text-light mb-1"> Subscribe </h5>
+        <p class="text-center text-muted mb-3"> For information about promotions </p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning text-light"> Subscribe </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="container-fluid py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start text-light">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">Vizia's Cafe</h5>
+                <p class="text-muted small">A delicious, comfortable and affordable place to eat for all groups.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0 ">
+                <h6 class="fw-bold mb-3 text-light">Navigation</h6>
+                <ul class="list-unstyled text-light">
+                    <li ><a href="#home" class="text-muted text-decoration-none">Home</a></li>
+                    <li><a href="#promo" class="text-muted text-decoration-none">Promo</a></li>
+                    <li><a href="#ulasan" class="text-muted text-decoration-none">Product</a></li>
+                    <li><a href="#reserve" class="text-muted text-decoration-none">Reservation</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3 ">Contact</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl. Rasmbos No. 129 West Jakarta</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 812 3745 0958</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>Vizia's Cafe@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; 2026 Vizia's Cafe. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+</body>
+</html>
